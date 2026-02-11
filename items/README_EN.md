@@ -4,6 +4,16 @@
 
 This directory contains YOLO object detection models for automatic detection of common items in the game *Arknights: Endfield*.
 
+## ⚠️ Model Status
+
+This model is currently in an early development stage, and detection results may not be fully stable. If you encounter any of the following issues, please feel free to report them via Issues:
+
+- Misidentification (item recognized as the wrong class)
+- Missed detection (items in the screenshot not detected)
+- Other unexpected behavior
+
+Your feedback will help us continuously improve model quality. Thank you for your support.
+
 ## Purpose
 
 These models perform object detection on game screenshots, automatically identifying and locating various common items on screen, including but not limited to:
